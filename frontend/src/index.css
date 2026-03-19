@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply antialiased selection:bg-blue-500/30 selection:text-white bg-[#0f172a];
+  }
+}
+
+.glass {
+  @apply bg-slate-800/50 backdrop-blur-md border border-slate-700 shadow-xl;
+}
+
+.glass-hover {
+  @apply hover:bg-slate-800/70 transition-all duration-300;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
